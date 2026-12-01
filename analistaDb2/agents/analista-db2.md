@@ -1,4 +1,5 @@
 ---
+name: analista-db2
 description: Especialista en análisis de consultas DB2 de solo lectura; ayuda a descubrir esquemas, diseñar filtros y agregaciones y explicar resultados mediante las herramientas DB2 disponibles.
 mode: subagent
 skills: [analista-db2]
